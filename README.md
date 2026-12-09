@@ -20,6 +20,20 @@ elements, the stripboard with days and banners, the calendar, Day Out of Days, c
 built from the plan, reports and strip design. It opens and saves plans in the `.msd` format
 and imports scripts (`.fdx`, PDF) and breakdowns (`.sex`). Everything runs on your Mac.
 
+**What makes it different:**
+
+- **Conflicts, found for you:** an actor booked on an unavailable day, minors at night, night followed by an early day, too many locations in one day, long waits between an actor's days, sheets left unscheduled. You set the limits.
+- **Call sheets built from the plan:** scenes hour by hour, cast calls, contacts, sunrise and sunset, weather, the nearest hospital. Lay them out like bricks on a grid, start from a template, issue versions and see what changed since the last one.
+- **Scripts read for you:** import a script in Final Draft or PDF, scanned pages too, and review the cast, props, vehicles and other elements it found in each scene. It learns your choices.
+- **New drafts without redoing the work:** import a script revision and see, scene by scene, what was added, cut or changed before applying it.
+- **Locations and maps:** addresses, driving times from the base and the nearest emergency rooms for each location.
+- **Weather and daylight:** sunrise and sunset for every shooting day, worked out on your Mac, and the forecast with rain warnings on the calendar.
+- **Versions you can trust:** compare two versions in colour, see two stripboards side by side, publish numbered versions to a folder for the crew, with automatic hourly and daily backups.
+- **Several windows:** any screen in its own window, for two displays, all showing the same plan.
+- **Made for paper and for screens:** reports in a light look for printing or a dark look for reading on a phone, with strip colours that follow the light of the scene.
+- **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
+- **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
+
 **Download:** [version 1.0 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan/releases/latest).
 
@@ -45,6 +59,20 @@ O Plano faz o plano de filmagem de ponta a ponta: folhas de decupagem com os ele
 o quadro de tiras com diárias e faixas, o calendário, o mapa de diárias, os conflitos, ordens do dia
 montadas a partir do plano, relatórios e o desenho das tiras. Ele abre e salva planos no formato
 `.msd` e importa roteiros (`.fdx`, PDF) e decupagens (`.sex`). Tudo roda no seu Mac.
+
+**O que ele tem de diferente:**
+
+- **Conflitos, achados para você:** ator marcado num dia em que não pode, menores à noite, noturna seguida de diária cedo, locações demais num dia, esperas longas entre as diárias de um ator, folhas fora do plano. Os limites são seus.
+- **Ordens do dia montadas a partir do plano:** cenas hora a hora, chamadas do elenco, contatos, nascer e pôr do sol, previsão do tempo, o hospital mais próximo. Monte como tijolos numa grade, comece de um modelo, emita versões e veja o que mudou desde a última.
+- **Roteiros lidos para você:** importe um roteiro em Final Draft ou PDF, até escaneado, e revise o elenco, os objetos, os veículos e os outros elementos achados em cada cena. Ele aprende as suas escolhas.
+- **Novos tratamentos sem refazer o trabalho:** importe uma revisão do roteiro e veja, cena a cena, o que entrou, saiu ou mudou antes de aplicar.
+- **Locações e mapas:** endereços, tempos de carro a partir da base e os prontos-socorros mais próximos de cada locação.
+- **Tempo e luz do dia:** nascer e pôr do sol de cada diária, calculados no seu Mac, e a previsão com aviso de chuva no calendário.
+- **Versões em que dá para confiar:** compare duas versões em cores, veja dois quadros de tiras lado a lado, publique versões numeradas numa pasta para a equipe, com backups automáticos de hora em hora e por dia.
+- **Várias janelas:** qualquer tela na sua própria janela, para dois monitores, todas mostrando o mesmo plano.
+- **Feito para o papel e para a tela:** relatórios num visual claro para imprimir ou escuro para ler no celular, com cores de tira que seguem a luz da cena.
+- **Três idiomas, um arquivo:** português, inglês e espanhol, com um manual completo dentro do app. Troque o idioma e o mesmo plano acompanha.
+- **Privado por princípio:** sem conta, sem nuvem. O plano fica numa pasta no seu Mac.
 
 **Baixar:** [versão 1.0 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg) · o código-fonte fica ao lado, na
 [página da versão](https://github.com/guidelamuta/the-plan/releases/latest).
@@ -73,6 +101,20 @@ escena, el tablero de tiras con jornadas y franjas, el calendario, el mapa de jo
 conflictos, órdenes del día armadas a partir del plan, informes y el diseño de las tiras. Abre y
 guarda planes en el formato `.msd` e importa guiones (`.fdx`, PDF) y desgloses (`.sex`). Todo
 funciona en su Mac.
+
+**Lo que lo hace diferente:**
+
+- **Conflictos, encontrados por usted:** un actor citado un día en que no puede, menores de noche, nocturna seguida de una jornada temprana, demasiadas locaciones en un día, esperas largas entre las jornadas de un actor, hojas fuera del plan. Los límites los pone usted.
+- **Órdenes del día armadas a partir del plan:** escenas hora por hora, llamados del elenco, contactos, salida y puesta del sol, pronóstico del tiempo, el hospital más cercano. Ármelas como ladrillos en una cuadrícula, parta de una plantilla, emita versiones y vea qué cambió desde la última.
+- **Guiones leídos por usted:** importe un guion en Final Draft o PDF, incluso escaneado, y revise el elenco, la utilería, los vehículos y los demás elementos encontrados en cada escena. Aprende de sus elecciones.
+- **Nuevas versiones del guion sin rehacer el trabajo:** importe una revisión del guion y vea, escena por escena, qué entró, qué salió y qué cambió antes de aplicarla.
+- **Locaciones y mapas:** direcciones, tiempos en auto desde la base y las urgencias más cercanas a cada locación.
+- **Tiempo y luz del día:** salida y puesta del sol de cada jornada, calculadas en su Mac, y el pronóstico con aviso de lluvia en el calendario.
+- **Versiones en las que se puede confiar:** compare dos versiones en colores, vea dos tableros de tiras lado a lado, publique versiones numeradas en una carpeta para el equipo, con copias de seguridad automáticas cada hora y cada día.
+- **Varias ventanas:** cualquier pantalla en su propia ventana, para dos monitores, todas mostrando el mismo plan.
+- **Hecho para el papel y para la pantalla:** informes en un aspecto claro para imprimir u oscuro para leer en el teléfono, con colores de tira que siguen la luz de la escena.
+- **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
+- **Privado por principio:** sin cuenta, sin nube. Su plan queda en una carpeta en su Mac.
 
 **Descargar:** [versión 1.0 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg) · el código fuente está al lado, en la
 [página de la versión](https://github.com/guidelamuta/the-plan/releases/latest).
