@@ -1,0 +1,10 @@
+name: Idea / Sugestão / Sugerencia
+description: An idea for The Plan / Uma ideia para O Plano / Una idea para El Plan
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea / Sugestão / Sugerencia
+    validations:
+      required: true

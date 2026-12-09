@@ -1,0 +1,37 @@
+name: Problem / Problema
+description: Something didn't work as expected / Algo não funcionou como esperado / Algo no funcionó como se esperaba
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please don't attach plans or scripts: they hold a production's private data.
+        Por favor, não anexe planos nem roteiros: eles têm dados privados da produção.
+        Por favor, no adjunte planes ni guiones: tienen datos privados de la producción.
+  - type: input
+    id: version
+    attributes:
+      label: App version / Versão do app / Versión de la app
+      description: The Plan → About The Plan
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS and Mac / macOS e Mac / macOS y Mac
+      description: Apple menu → About This Mac
+      placeholder: "macOS 15.2, Apple M2"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / O que aconteceu / Qué pasó
+      description: What you did, what you expected and what happened / O que você fez, o que esperava e o que aconteceu / Qué hizo, qué esperaba y qué pasó
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to repeat it (optional) / Como repetir (opcional) / Cómo repetirlo (opcional)
