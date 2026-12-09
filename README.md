@@ -3,7 +3,7 @@
 # The Plan · O Plano · El Plan
 
 **Shooting schedules for film and TV on the Mac, free and open.**
-Breakdown sheets, stripboard, calendar, Day Out of Days, call sheets and reports, in the `.msd` format.
+Breakdown sheets, stripboard, calendar, Day Out of Days, call sheets and reports.
 
 *macOS 14 (Sonoma) or newer · Apple silicon Mac*
 
