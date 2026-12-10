@@ -1,5 +1,11 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.10-2 — 2026-12-10
+
+- One Import Script or Breakdown… button takes a Final Draft script, a PDF script (scanned too) or a breakdown; the welcome screen imports scripts in .fdx or PDF.
+  - *Um só botão, Importar Roteiro ou Decupagem…, aceita roteiro do Final Draft, roteiro em PDF (até escaneado) ou decupagem; a tela de boas-vindas importa roteiros em .fdx ou PDF.*
+  - *Un solo botón, Importar Guion o Desglose…, acepta un guion de Final Draft, un guion en PDF (incluso escaneado) o un desglose; la pantalla de bienvenida importa guiones en .fdx o PDF.*
+
 ## 2026.12.10 — 2026-12-10
 
 - An empty stripboard or breakdown sheet list offers Open the Sample Production, to look around first.

@@ -4,28 +4,25 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.10</title>
-      <pubDate>Thu, 10 Dec 2026 22:54:19 +0000</pubDate>
-      <sparkle:version>2026.12.10</sparkle:version>
-      <sparkle:shortVersionString>2026.12.10</sparkle:shortVersionString>
+      <title>The Plan 2026.12.10-2</title>
+      <pubDate>Thu, 10 Dec 2026 23:11:58 +0000</pubDate>
+      <sparkle:version>2026.12.10.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.10-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul>
-<li>An empty stripboard or breakdown sheet list offers Open the Sample Production, to look around first.</li>
-<li>The Help menu keeps the manual; the guide stays beside the app in the .dmg.</li>
-<li>Updates come from the page&#x27;s new address (the old one still works).</li>
-</ul>
+      <description><![CDATA[<p>English:</p>
 <ul>
-<li>O quadro de tiras e as folhas vazios oferecem Abrir a Produção de Exemplo, para conhecer o app primeiro.</li>
-<li>O menu Ajuda fica com o manual; o guia continua ao lado do app no .dmg.</li>
-<li>As atualizações vêm do endereço novo da página (o antigo continua funcionando).</li>
+<li>One Import Script or Breakdown… button takes a Final Draft script, a PDF script (scanned too) or a breakdown; the welcome screen imports scripts in .fdx or PDF.</li>
 </ul>
+<p>Português:</p>
 <ul>
-<li>El tablero de tiras y las hojas vacías ofrecen Abrir la Producción de Ejemplo, para conocer la app primero.</li>
-<li>El menú Ayuda queda con el manual; la guía sigue junto a la app en el .dmg.</li>
-<li>Las actualizaciones llegan desde la nueva dirección de la página (la anterior sigue funcionando).</li>
+<li>Um só botão, Importar Roteiro ou Decupagem…, aceita roteiro do Final Draft, roteiro em PDF (até escaneado) ou decupagem; a tela de boas-vindas importa roteiros em .fdx ou PDF.</li>
+</ul>
+<p>Español:</p>
+<ul>
+<li>Un solo botón, Importar Guion o Desglose…, acepta un guion de Final Draft, un guion en PDF (incluso escaneado) o un desglose; la pantalla de bienvenida importa guiones en .fdx o PDF.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.10/the-plan-2026.12.10.dmg" length="18090910" type="application/octet-stream"
-                 sparkle:edSignature="C/3KCZDtK3trCY1tyUMPcxrD2FSMlRz0tUhQ9SQjfFTMlJIN/HBYW19OHNKNaFRDjK4mh1qOAWaUVApLXt4CAA=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.10-2/the-plan-2026.12.10-2.dmg" length="18086926" type="application/octet-stream"
+                 sparkle:edSignature="5YCH40b8NxfzWnUm1+2vlfn2Kbzx50TyJEoJTxlmT+9BxiNPLEQ3bwf6pRfkLvdZH1CKZdpZVDKINN2vEVu8CA=="/>
     </item>
   </channel>
 </rss>

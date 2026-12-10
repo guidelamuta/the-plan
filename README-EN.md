@@ -32,7 +32,7 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
 - **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
 
-**Download:** [version 2026.12.10 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.10/the-plan-2026.12.10.dmg) · source code beside it, on the
+**Download:** [version 2026.12.10-2 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.10-2/the-plan-2026.12.10-2.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
