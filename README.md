@@ -1,61 +1,18 @@
 <img src="assets/the-plan-icon.png" width="96" align="right" alt="">
 
-# The Plan · O Plano · El Plan
+# O Plano
 
-**Shooting schedules for film and TV on the Mac: free, open and automated.**
-Breakdown sheets, stripboard, calendar, Day Out of Days and reports, with the heavy lifting done for you:
-scripts read into scenes and elements (scanned PDFs too), conflicts found on their own, call sheets built
-from the plan, script revisions compared scene by scene, weather, daylight and the nearest hospital for
-every location.
+**Planos de filmagem para cinema e TV no Mac: gratuito, aberto e automatizado.**
+Folhas de decupagem, quadro de tiras, calendário, mapa de diárias e relatórios, com o trabalho pesado feito
+para você: roteiros lidos em cenas e elementos (até PDF escaneado), conflitos achados sozinhos, ordens do dia
+montadas a partir do plano, revisões do roteiro comparadas cena a cena, tempo, luz do dia e o hospital mais
+próximo de cada locação.
 
-*macOS 14 (Sonoma) or newer · Apple silicon Mac*
+*macOS 14 (Sonoma) ou mais novo · Mac com chip Apple*
 
-[English](#english) · [Português](#português) · [Español](#español) · [Version history](CHANGELOG.md)
+[English](README-EN.md) · [Español](README-ES.md) · [Histórico de versões](CHANGELOG.md)
 
-![The Plan](assets/the-plan.png)
-
----
-
-## English
-
-The Plan does a production's plan from start to finish: breakdown sheets with every scene's
-elements, the stripboard with days and banners, the calendar, Day Out of Days, conflicts, call sheets
-built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) and breakdowns (`.sex`). Everything runs on your Mac.
-
-**What makes it different:**
-
-- **Conflicts, found for you:** an actor booked on an unavailable day, minors at night, night followed by an early day, too many locations in one day, long waits between an actor's days, sheets left unscheduled. You set the limits.
-- **Call sheets built from the plan:** scenes hour by hour, cast calls, contacts, sunrise and sunset, weather, the nearest hospital. Lay them out like bricks on a grid, start from a template, issue versions and see what changed since the last one.
-- **Scripts read for you:** import a script in Final Draft or PDF, scanned pages too, and review the cast, props, vehicles and other elements it found in each scene. It learns your choices.
-- **New drafts without redoing the work:** import a script revision and see, scene by scene, what was added, cut or changed before applying it.
-- **Locations and maps:** addresses, driving times from the base and the nearest emergency rooms for each location.
-- **Weather and daylight:** sunrise and sunset for every shooting day, worked out on your Mac, and the forecast with rain warnings on the calendar.
-- **Versions you can trust:** compare two versions in colour, see two stripboards side by side, publish numbered versions to a folder for the crew, with automatic hourly and daily backups.
-- **Several windows:** any screen in its own window, for two displays, all showing the same plan.
-- **Made for paper and for screens:** reports in a light look for printing or a dark look for reading on a phone, with strip colours that follow the light of the scene.
-- **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
-- **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
-
-**Download:** [version 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · source code beside it, on the
-[release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
-
-**Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
-no paid Apple signature: go to **System Settings → Privacy & Security** and click **Open Anyway**.
-Or, in Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
-
-**Updates:** the app looks for a new version once a day and asks before installing (you can turn
-it off in **The Plan → Settings…**).
-
-**Guide and manual:** in the app, under **Help → The Plan Guide** and **Help → The Plan Manual**.
-
-**Problems and ideas:** **Help → Report a Problem…** opens a new
-[issue](https://github.com/guidelamuta/the-plan-releases/issues) with the versions filled in. Please don't
-attach plans or scripts: they hold a production's private data.
-
-**Support:** The Plan is and stays free, with nothing locked. If it helps you, you can
-[buy me a coffee](https://buymeacoffee.com/guidelamuta).
-
-## Português
+![O Plano](assets/the-plan.png)
 
 O Plano faz o plano de filmagem de ponta a ponta: folhas de decupagem com os elementos de cada cena,
 o quadro de tiras com diárias e faixas, o calendário, o mapa de diárias, os conflitos, ordens do dia
@@ -95,49 +52,9 @@ não anexe planos nem roteiros: eles têm dados privados da produção.
 **Apoie:** O Plano é e continua gratuito, sem nada bloqueado. Se ele ajuda você, dá para
 [apoiar com um café](https://buymeacoffee.com/guidelamuta).
 
-## Español
-
-El Plan hace el plan de rodaje de principio a fin: hojas de desglose con los elementos de cada
-escena, el tablero de tiras con jornadas y franjas, el calendario, el mapa de jornadas, los
-conflictos, órdenes del día armadas a partir del plan, informes y el diseño de las tiras. Importa guiones (`.fdx`, PDF) y desgloses (`.sex`). Todo
-funciona en su Mac.
-
-**Lo que lo hace diferente:**
-
-- **Conflictos, encontrados por usted:** un actor citado un día en que no puede, menores de noche, nocturna seguida de una jornada temprana, demasiadas locaciones en un día, esperas largas entre las jornadas de un actor, hojas fuera del plan. Los límites los pone usted.
-- **Órdenes del día armadas a partir del plan:** escenas hora por hora, llamados del elenco, contactos, salida y puesta del sol, pronóstico del tiempo, el hospital más cercano. Ármelas como ladrillos en una cuadrícula, parta de una plantilla, emita versiones y vea qué cambió desde la última.
-- **Guiones leídos por usted:** importe un guion en Final Draft o PDF, incluso escaneado, y revise el elenco, la utilería, los vehículos y los demás elementos encontrados en cada escena. Aprende de sus elecciones.
-- **Nuevas versiones del guion sin rehacer el trabajo:** importe una revisión del guion y vea, escena por escena, qué entró, qué salió y qué cambió antes de aplicarla.
-- **Locaciones y mapas:** direcciones, tiempos en auto desde la base y las urgencias más cercanas a cada locación.
-- **Tiempo y luz del día:** salida y puesta del sol de cada jornada, calculadas en su Mac, y el pronóstico con aviso de lluvia en el calendario.
-- **Versiones en las que se puede confiar:** compare dos versiones en colores, vea dos tableros de tiras lado a lado, publique versiones numeradas en una carpeta para el equipo, con copias de seguridad automáticas cada hora y cada día.
-- **Varias ventanas:** cualquier pantalla en su propia ventana, para dos monitores, todas mostrando el mismo plan.
-- **Hecho para el papel y para la pantalla:** informes en un aspecto claro para imprimir u oscuro para leer en el teléfono, con colores de tira que siguen la luz de la escena.
-- **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
-- **Privado por principio:** sin cuenta, sin nube. Su plan queda en una carpeta en su Mac.
-
-**Descargar:** [versión 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · el código fuente está al lado, en la
-[página de la versión](https://github.com/guidelamuta/the-plan-releases/releases/latest).
-
-**Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no
-tiene firma paga de Apple: vaya a **Ajustes del Sistema → Privacidad y Seguridad** y haga clic en
-**Abrir de Todos Modos**. O, en Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
-
-**Actualizaciones:** la app busca una versión nueva una vez al día y pregunta antes de instalar (se
-puede desactivar en **El Plan → Ajustes…**).
-
-**Guía y manual:** en la app, en **Ayuda → Guía de El Plan** y **Ayuda → Manual de El Plan**.
-
-**Problemas e ideas:** **Ayuda → Informar de un Problema…** abre un
-[informe nuevo](https://github.com/guidelamuta/the-plan-releases/issues) con las versiones completadas. Por
-favor, no adjunte planes ni guiones: tienen datos privados de la producción.
-
-**Apoyo:** El Plan es y seguirá siendo gratuito, sin nada bloqueado. Si le ayuda, puede
-[apoyar con un café](https://buymeacoffee.com/guidelamuta).
-
 ---
 
-The Plan © 2026 Guilherme Delamuta · free software under the GNU Affero General Public License,
-version 3 ([LICENSE](LICENSE)); no warranty. Automatic updates use Sparkle (MIT licence).
-The Plan is an independent program, not connected with or endorsed by the makers of other programs
-whose file formats it reads.
+O Plano © 2026 Guilherme Delamuta · software livre sob a Licença Pública Geral Affero GNU (AGPL), versão 3
+([LICENSE](LICENSE)); sem garantia. As atualizações automáticas usam o Sparkle (licença MIT).
+O Plano é um programa independente, sem ligação com os fabricantes de outros programas cujos formatos de
+arquivo ele lê, nem endossado por eles.
