@@ -4,31 +4,31 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 1.0</title>
-      <pubDate>Wed, 09 Dec 2026 23:57:56 +0000</pubDate>
-      <sparkle:version>1.0</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <title>The Plan 2026.12.9</title>
+      <pubDate>Thu, 10 Dec 2026 00:11:22 +0000</pubDate>
+      <sparkle:version>2026.12.9</sparkle:version>
+      <sparkle:shortVersionString>2026.12.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The Plan 1.0</p>
+      <description><![CDATA[<p>The Plan 2026.12.9</p>
 <ul>
 <li>First public version: breakdown sheets, stripboard, calendar, Day Out of Days, conflicts, call sheets, reports and strip design, in English, Portuguese and Spanish.</li>
 <li>Imports scripts (.fdx, PDF) and breakdowns (.sex).</li>
 <li>Free software under the GNU Affero General Public License, version 3; the source code of each version is beside the .dmg.</li>
 </ul>
-<p>O Plano 1.0</p>
+<p>O Plano 2026.12.9</p>
 <ul>
 <li>Primeira versão pública: folhas de decupagem, quadro de tiras, calendário, mapa de diárias, conflitos, ordens do dia, relatórios e desenho das tiras, em inglês, português e espanhol.</li>
 <li>Importa roteiros (.fdx, PDF) e decupagens (.sex).</li>
 <li>Software livre sob a Licença Pública Geral Affero GNU, versão 3; o código-fonte de cada versão fica ao lado do .dmg.</li>
 </ul>
-<p>El Plan 1.0</p>
+<p>El Plan 2026.12.9</p>
 <ul>
 <li>Primera versión pública: hojas de desglose, tablero de tiras, calendario, mapa de jornadas, conflictos, órdenes del día, informes y diseño de las tiras, en inglés, portugués y español.</li>
 <li>Importa guiones (.fdx, PDF) y desgloses (.sex).</li>
 <li>Software libre bajo la Licencia Pública General Affero GNU, versión 3; el código fuente de cada versión está junto al .dmg.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg" length="18097223" type="application/octet-stream"
-                 sparkle:edSignature="JdEnT3gU0xMMz1zx6C6PLeIqRNWqv9FiVCJyRpdJzuagCOgTpvAPksymjozkqlltDB/7qWI9oIV8/1qeMrHKAg=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg" length="18098077" type="application/octet-stream"
+                 sparkle:edSignature="wNEW96GBktuUTuyqUTf4QlWn9qNp6HKfUvUoYmb0G+Cr8LWWOXDVb4KGXyQayzU1/Q1EgrRNrGIoh5QnNEucCA=="/>
     </item>
   </channel>
 </rss>

@@ -36,7 +36,7 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
 - **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
 
-**Download:** [version 1.0 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg) · source code beside it, on the
+**Download:** [version 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
@@ -75,7 +75,7 @@ montadas a partir do plano, relatórios e o desenho das tiras. Ele importa rotei
 - **Três idiomas, um arquivo:** português, inglês e espanhol, com um manual completo dentro do app. Troque o idioma e o mesmo plano acompanha.
 - **Privado por princípio:** sem conta, sem nuvem. O plano fica numa pasta no seu Mac.
 
-**Baixar:** [versão 1.0 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg) · o código-fonte fica ao lado, na
+**Baixar:** [versão 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · o código-fonte fica ao lado, na
 [página da versão](https://github.com/guidelamuta/the-plan/releases/latest).
 
 **Instalar:** abra o `.dmg` e
@@ -116,7 +116,7 @@ funciona en su Mac.
 - **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
 - **Privado por principio:** sin cuenta, sin nube. Su plan queda en una carpeta en su Mac.
 
-**Descargar:** [versión 1.0 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg) · el código fuente está al lado, en la
+**Descargar:** [versión 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · el código fuente está al lado, en la
 [página de la versión](https://github.com/guidelamuta/the-plan/releases/latest).
 
 **Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no

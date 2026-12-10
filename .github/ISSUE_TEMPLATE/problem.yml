@@ -13,7 +13,7 @@ body:
     attributes:
       label: App version / Versão do app / Versión de la app
       description: The Plan → About The Plan
-      placeholder: "1.0"
+      placeholder: "2026.12.9"
     validations:
       required: true
   - type: input
