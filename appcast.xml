@@ -27,7 +27,7 @@
 <li>Importa guiones (.fdx, PDF) y desgloses (.sex).</li>
 <li>Software libre bajo la Licencia Pública General Affero GNU, versión 3; el código fuente de cada versión está junto al .dmg.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg" length="18098077" type="application/octet-stream"
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg" length="18098077" type="application/octet-stream"
                  sparkle:edSignature="wNEW96GBktuUTuyqUTf4QlWn9qNp6HKfUvUoYmb0G+Cr8LWWOXDVb4KGXyQayzU1/Q1EgrRNrGIoh5QnNEucCA=="/>
     </item>
   </channel>

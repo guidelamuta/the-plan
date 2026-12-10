@@ -36,8 +36,8 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
 - **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
 
-**Download:** [version 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · source code beside it, on the
-[release page](https://github.com/guidelamuta/the-plan/releases/latest).
+**Download:** [version 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · source code beside it, on the
+[release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
 no paid Apple signature: go to **System Settings → Privacy & Security** and click **Open Anyway**.
@@ -49,7 +49,7 @@ it off in **The Plan → Settings…**).
 **Guide and manual:** in the app, under **Help → The Plan Guide** and **Help → The Plan Manual**.
 
 **Problems and ideas:** **Help → Report a Problem…** opens a new
-[issue](https://github.com/guidelamuta/the-plan/issues) with the versions filled in. Please don't
+[issue](https://github.com/guidelamuta/the-plan-releases/issues) with the versions filled in. Please don't
 attach plans or scripts: they hold a production's private data.
 
 **Support:** The Plan is and stays free, with nothing locked. If it helps you, you can
@@ -75,8 +75,8 @@ montadas a partir do plano, relatórios e o desenho das tiras. Ele importa rotei
 - **Três idiomas, um arquivo:** português, inglês e espanhol, com um manual completo dentro do app. Troque o idioma e o mesmo plano acompanha.
 - **Privado por princípio:** sem conta, sem nuvem. O plano fica numa pasta no seu Mac.
 
-**Baixar:** [versão 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · o código-fonte fica ao lado, na
-[página da versão](https://github.com/guidelamuta/the-plan/releases/latest).
+**Baixar:** [versão 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · o código-fonte fica ao lado, na
+[página da versão](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra o `.dmg` e
 arraste o **The Plan** para **Applications**. Na primeira vez o macOS bloqueia, porque o app não tem
@@ -89,7 +89,7 @@ para desligar em **O Plano → Ajustes…**).
 **Guia e manual:** no app, em **Ajuda → Guia do O Plano** e **Ajuda → Manual do O Plano**.
 
 **Problemas e ideias:** **Ajuda → Relatar um Problema…** abre um
-[relato novo](https://github.com/guidelamuta/the-plan/issues) com as versões preenchidas. Por favor,
+[relato novo](https://github.com/guidelamuta/the-plan-releases/issues) com as versões preenchidas. Por favor,
 não anexe planos nem roteiros: eles têm dados privados da produção.
 
 **Apoie:** O Plano é e continua gratuito, sem nada bloqueado. Se ele ajuda você, dá para
@@ -116,8 +116,8 @@ funciona en su Mac.
 - **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
 - **Privado por principio:** sin cuenta, sin nube. Su plan queda en una carpeta en su Mac.
 
-**Descargar:** [versión 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · el código fuente está al lado, en la
-[página de la versión](https://github.com/guidelamuta/the-plan/releases/latest).
+**Descargar:** [versión 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · el código fuente está al lado, en la
+[página de la versión](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no
 tiene firma paga de Apple: vaya a **Ajustes del Sistema → Privacidad y Seguridad** y haga clic en
@@ -129,7 +129,7 @@ puede desactivar en **El Plan → Ajustes…**).
 **Guía y manual:** en la app, en **Ayuda → Guía de El Plan** y **Ayuda → Manual de El Plan**.
 
 **Problemas e ideas:** **Ayuda → Informar de un Problema…** abre un
-[informe nuevo](https://github.com/guidelamuta/the-plan/issues) con las versiones completadas. Por
+[informe nuevo](https://github.com/guidelamuta/the-plan-releases/issues) con las versiones completadas. Por
 favor, no adjunte planes ni guiones: tienen datos privados de la producción.
 
 **Apoyo:** El Plan es y seguirá siendo gratuito, sin nada bloqueado. Si le ayuda, puede
