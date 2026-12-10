@@ -17,8 +17,7 @@ Breakdown sheets, stripboard, calendar, Day Out of Days, call sheets and reports
 
 The Plan does a production's plan from start to finish: breakdown sheets with every scene's
 elements, the stripboard with days and banners, the calendar, Day Out of Days, conflicts, call sheets
-built from the plan, reports and strip design. It opens and saves plans in the `.msd` format
-and imports scripts (`.fdx`, PDF) and breakdowns (`.sex`). Everything runs on your Mac.
+built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) and breakdowns (`.sex`). Everything runs on your Mac.
 
 **What makes it different:**
 
@@ -44,7 +43,7 @@ Or, in Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
 **Updates:** the app looks for a new version once a day and asks before installing (you can turn
 it off in **The Plan → Settings…**).
 
-**Guide:** [Guides/README-EN.md](Guides/README-EN.md), also in the app under **Help → The Plan Guide**.
+**Guide and manual:** in the app, under **Help → The Plan Guide** and **Help → The Plan Manual**.
 
 **Problems and ideas:** **Help → Report a Problem…** opens a new
 [issue](https://github.com/guidelamuta/the-plan/issues) with the versions filled in. Please don't
@@ -57,8 +56,7 @@ attach plans or scripts: they hold a production's private data.
 
 O Plano faz o plano de filmagem de ponta a ponta: folhas de decupagem com os elementos de cada cena,
 o quadro de tiras com diárias e faixas, o calendário, o mapa de diárias, os conflitos, ordens do dia
-montadas a partir do plano, relatórios e o desenho das tiras. Ele abre e salva planos no formato
-`.msd` e importa roteiros (`.fdx`, PDF) e decupagens (`.sex`). Tudo roda no seu Mac.
+montadas a partir do plano, relatórios e o desenho das tiras. Ele importa roteiros (`.fdx`, PDF) e decupagens (`.sex`). Tudo roda no seu Mac.
 
 **O que ele tem de diferente:**
 
@@ -85,7 +83,7 @@ assinatura paga da Apple: vá em **Ajustes do Sistema → Privacidade e Seguran�
 **Atualizações:** o app procura uma versão nova uma vez por dia e pergunta antes de instalar (dá
 para desligar em **O Plano → Ajustes…**).
 
-**Guia:** [Guides/LEIA-ME.md](Guides/LEIA-ME.md), também no app em **Ajuda → Guia do O Plano**.
+**Guia e manual:** no app, em **Ajuda → Guia do O Plano** e **Ajuda → Manual do O Plano**.
 
 **Problemas e ideias:** **Ajuda → Relatar um Problema…** abre um
 [relato novo](https://github.com/guidelamuta/the-plan/issues) com as versões preenchidas. Por favor,
@@ -98,8 +96,7 @@ não anexe planos nem roteiros: eles têm dados privados da produção.
 
 El Plan hace el plan de rodaje de principio a fin: hojas de desglose con los elementos de cada
 escena, el tablero de tiras con jornadas y franjas, el calendario, el mapa de jornadas, los
-conflictos, órdenes del día armadas a partir del plan, informes y el diseño de las tiras. Abre y
-guarda planes en el formato `.msd` e importa guiones (`.fdx`, PDF) y desgloses (`.sex`). Todo
+conflictos, órdenes del día armadas a partir del plan, informes y el diseño de las tiras. Importa guiones (`.fdx`, PDF) y desgloses (`.sex`). Todo
 funciona en su Mac.
 
 **Lo que lo hace diferente:**
@@ -126,7 +123,7 @@ tiene firma paga de Apple: vaya a **Ajustes del Sistema → Privacidad y Segurid
 **Actualizaciones:** la app busca una versión nueva una vez al día y pregunta antes de instalar (se
 puede desactivar en **El Plan → Ajustes…**).
 
-**Guía:** [Guides/LEAME.md](Guides/LEAME.md), también en la app en **Ayuda → Guía de El Plan**.
+**Guía y manual:** en la app, en **Ayuda → Guía de El Plan** y **Ayuda → Manual de El Plan**.
 
 **Problemas e ideas:** **Ayuda → Informar de un Problema…** abre un
 [informe nuevo](https://github.com/guidelamuta/the-plan/issues) con las versiones completadas. Por

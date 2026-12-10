@@ -12,19 +12,19 @@
       <description><![CDATA[<p>The Plan 1.0</p>
 <ul>
 <li>First public version: breakdown sheets, stripboard, calendar, Day Out of Days, conflicts, call sheets, reports and strip design, in English, Portuguese and Spanish.</li>
-<li>Opens and saves plans in the .msd format; imports scripts (.fdx, PDF) and breakdowns (.sex).</li>
+<li>Imports scripts (.fdx, PDF) and breakdowns (.sex).</li>
 <li>Free software under the GNU Affero General Public License, version 3; the source code of each version is beside the .dmg.</li>
 </ul>
 <p>O Plano 1.0</p>
 <ul>
 <li>Primeira versão pública: folhas de decupagem, quadro de tiras, calendário, mapa de diárias, conflitos, ordens do dia, relatórios e desenho das tiras, em inglês, português e espanhol.</li>
-<li>Abre e salva planos no formato .msd; importa roteiros (.fdx, PDF) e decupagens (.sex).</li>
+<li>Importa roteiros (.fdx, PDF) e decupagens (.sex).</li>
 <li>Software livre sob a Licença Pública Geral Affero GNU, versão 3; o código-fonte de cada versão fica ao lado do .dmg.</li>
 </ul>
 <p>El Plan 1.0</p>
 <ul>
 <li>Primera versión pública: hojas de desglose, tablero de tiras, calendario, mapa de jornadas, conflictos, órdenes del día, informes y diseño de las tiras, en inglés, portugués y español.</li>
-<li>Abre y guarda planes en el formato .msd; importa guiones (.fdx, PDF) y desgloses (.sex).</li>
+<li>Importa guiones (.fdx, PDF) y desgloses (.sex).</li>
 <li>Software libre bajo la Licencia Pública General Affero GNU, versión 3; el código fuente de cada versión está junto al .dmg.</li>
 </ul>]]></description>
       <enclosure url="https://github.com/guidelamuta/the-plan/releases/download/v1.0/ThePlan-1.0.dmg" length="18097223" type="application/octet-stream"
