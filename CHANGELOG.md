@@ -1,5 +1,17 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.10 — 2026-12-10
+
+- An empty stripboard or breakdown sheet list offers Open the Sample Production, to look around first.
+- The Help menu keeps the manual; the guide stays beside the app in the .dmg.
+- Updates come from the page's new address (the old one still works).
+- O quadro de tiras e as folhas vazios oferecem Abrir a Produção de Exemplo, para conhecer o app primeiro.
+- O menu Ajuda fica com o manual; o guia continua ao lado do app no .dmg.
+- As atualizações vêm do endereço novo da página (o antigo continua funcionando).
+- El tablero de tiras y las hojas vacías ofrecen Abrir la Producción de Ejemplo, para conocer la app primero.
+- El menú Ayuda queda con el manual; la guía sigue junto a la app en el .dmg.
+- Las actualizaciones llegan desde la nueva dirección de la página (la anterior sigue funcionando).
+
 ## 2026.12.9 — 2026-12-09
 
 - First public version: breakdown sheets, stripboard, calendar, Day Out of Days, conflicts, call sheets, reports and strip design, in English, Portuguese and Spanish.

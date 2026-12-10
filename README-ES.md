@@ -33,7 +33,7 @@ funciona en su Mac.
 - **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
 - **Privado por principio:** sin cuenta, sin nube. Su plan queda en una carpeta en su Mac.
 
-**Descargar:** [versión 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · el código fuente está al lado, en la
+**Descargar:** [versión 2026.12.10 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.10/the-plan-2026.12.10.dmg) · el código fuente está al lado, en la
 [página de la versión](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no
@@ -43,7 +43,7 @@ tiene firma paga de Apple: vaya a **Ajustes del Sistema → Privacidad y Segurid
 **Actualizaciones:** la app busca una versión nueva una vez al día y pregunta antes de instalar (se
 puede desactivar en **El Plan → Ajustes…**).
 
-**Guía y manual:** en la app, en **Ayuda → Guía de El Plan** y **Ayuda → Manual de El Plan**.
+**Manual:** en la app, en **Ayuda → Manual de El Plan**.
 
 **Problemas e ideas:** **Ayuda → Informar de un Problema…** abre un
 [informe nuevo](https://github.com/guidelamuta/the-plan-releases/issues) con las versiones completadas. Por

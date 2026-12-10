@@ -32,7 +32,7 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
 - **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
 
-**Download:** [version 2026.12.9 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.9/the-plan-2026.12.9.dmg) · source code beside it, on the
+**Download:** [version 2026.12.10 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.10/the-plan-2026.12.10.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
@@ -42,7 +42,7 @@ Or, in Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
 **Updates:** the app looks for a new version once a day and asks before installing (you can turn
 it off in **The Plan → Settings…**).
 
-**Guide and manual:** in the app, under **Help → The Plan Guide** and **Help → The Plan Manual**.
+**Manual:** in the app, under **Help → The Plan Manual**.
 
 **Problems and ideas:** **Help → Report a Problem…** opens a new
 [issue](https://github.com/guidelamuta/the-plan-releases/issues) with the versions filled in. Please don't
