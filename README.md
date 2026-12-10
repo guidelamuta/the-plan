@@ -2,8 +2,11 @@
 
 # The Plan · O Plano · El Plan
 
-**Shooting schedules for film and TV on the Mac, free and open.**
-Breakdown sheets, stripboard, calendar, Day Out of Days, call sheets and reports.
+**Shooting schedules for film and TV on the Mac: free, open and automated.**
+Breakdown sheets, stripboard, calendar, Day Out of Days and reports, with the heavy lifting done for you:
+scripts read into scenes and elements (scanned PDFs too), conflicts found on their own, call sheets built
+from the plan, script revisions compared scene by scene, weather, daylight and the nearest hospital for
+every location.
 
 *macOS 14 (Sonoma) or newer · Apple silicon Mac*
 
